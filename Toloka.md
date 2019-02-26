@@ -1,4 +1,4 @@
-# Yandex.Toloka (draft)
+# Yandex.Toloka
 Toloka is the crowdsourcing service of Yandex.
 
 In this document there is a brief description of the entities of the services and some notes about the usage of the web interface and the API.
@@ -48,7 +48,7 @@ Task pages/suites of this task pool type doesn't have a reward.
 ### Task
 There are 3 types of tasks:
 
-- main: task composed only by the question. Most of the task will be of this type;
+- main: task composed only by the input data. Most of the task will be of this type;
 - control (golden data): question with the correct answer. These tasks will be submitted to the performers to check his/her performance;
 - training: similar to control tasks, but also requires a hint other than the correct answer;
 
@@ -58,7 +58,7 @@ This entity describes a set of tasks inside a page shown to the performer.
 
 Task pages/suites can be created manually or automatically (smart mixing), letting Toloka choose which task insert in a page. Parameters to configure the smart mixing mode are stored in the Task pool entity.
 
-**NOTE**: If pages on poll are created automatically, it is no longer possible to create them manually and vice versa. If you want to mix the types of page generation, you need to create two different task pool for the same project.
+**NOTE**: If you request to create pages automatically, it is no longer possible to create them manually and vice versa. If you want to mix the types of page generation, you need to create two different task pool for the same project.
 
 ### Assignment
 This entity is created automatically when a performer answers a task suite/page. It contains the tasks of the suite/page, the id of the performer and the answer.
