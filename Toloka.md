@@ -35,7 +35,7 @@ A task pool contains N Tasks and it defines the following properties:
 - reward given to the performer for each task page/suite;
 - time per task;
 - set of attributes and rules to manage the quality control:
-    - overlap: number of performed asked for a task;
+    - overlap: number of performer asked for a task;
     - skills required by the performer to complete a task;
 - parameters to configure the smart mixing mode;
 
@@ -58,7 +58,7 @@ This entity describes a set of tasks inside a page shown to the performer.
 
 Task pages/suites can be created manually or automatically (smart mixing), letting Toloka choose which task insert in a page. Parameters to configure the smart mixing mode are stored in the Task pool entity.
 
-**NOTE**: If you request to create pages automatically, it is no longer possible to create them manually and vice versa. If you want to mix the types of page generation, you need to create two different task pool for the same project.
+**NOTE**: If you request to create pages automatically, it will be no longer possible to create them manually and vice versa. If you want to mix the types of page generation, you need to create two different task pools for the same project.
 
 ### Assignment
 This entity is created automatically when a performer answers a task suite/page. It contains the tasks of the suite/page, the id of the performer and the answer.
