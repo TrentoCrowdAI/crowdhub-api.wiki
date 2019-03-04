@@ -6,7 +6,7 @@ common attributes for the models
 	deleted_at   timestamp     (NULL means not deleted)
 
 
-hit
+job
 	common attrs
 	id_requester
 	data JSONB
@@ -30,13 +30,13 @@ requester
 
 item
 	common attrs
-	id_hit
+	id_job
 	data JSONB
 		gold  <boolean>
 
 predicate
 	common attrs
-	id_hit	
+	id_job	
 	data JSONB
 		description  <string>
 		multiple <boolean>  // if true then multiple choice.
@@ -44,14 +44,14 @@ predicate
 
 
 
-GET /hits
-GET /hits/<hit id>
-POST /hits
-PUT /hits/<hit id>
-DELETE /hits/<hit id>
-POST   /hits/<hit id>/publish
+GET /jobs
+GET /jobs/<job id>
+POST /jobs
+PUT /jobs/<job id>
+DELETE /jobs/<job id>
+POST   /jobs/<job id>/publish
 
-Boom.js for displaying errors, each dao uses try/catch and throws new Error(‘message’)
+Boom.js for displaying errors, each DAO uses try/catch and throws new Error(‘message’)
 then one middleware for handling errors and using Boom to wrap the JS Error into a boom error (javascript script error object has a property named message)
 ```
 
