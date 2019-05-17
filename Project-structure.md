@@ -43,3 +43,33 @@ By default we have three different types of block:
 * ```src/config```:
 
   This folder contains the configuration of all the project. In the index.js file some ENV variables are mapped to an object in order to access them easily from the project's code.
+
+* ```src/controllers```:
+
+  In this folder there are modules used to define the endpoints of the API. Each file refers to an entity, so it defines the endpoints of that entity and it is named as name-of-the-entity.controller.js.
+  Each controller file has its own .spec.js file which contains the tests related to that controller.
+
+  refs: [Servant endpoint definition (swagger file)](https://github.com/TrentoCrowdAI/servant-api/blob/develop/swagger.yaml)
+
+* ```src/dao```:
+
+  This folder contains the DAO implementation per each entity of servant. This modules interact directly with the postgres DB executing queries and retrieving the results.
+  refs: [DB entities](https://github.com/TrentoCrowdAI/servant-api/wiki/DB-entities)
+
+* ```src/db```:
+
+  The init.sql file is useful to recreate the postgres DB of the entire project. 
+  The index.js file contains a wrapper method used to execute queries on the db using an easy argument replacing logic and a retry logic. There is even a table which defines the available table in the DB without writing the table's name as a string.
+
+* ```src/delegates```:
+
+  Per each entity of the project there is a module inside this folder which has to check input data coming from the controllers, elaborate them and interact with the DAO modules if necessary. This folder contains almost all the logic of the entire project.
+
+* ```src/platform-api```:
+
+  Each folder located in this directory is a crowdsourcing platform that the project supports. Every folder has a file which implements the calls of the API for the specific platform.
+  By default there are two folders: f8 and toloka.
+
+* ```src/utils```:
+
+  This folder contains useful code shared among the entire project and not specifically related to some logic of servant. In particular two scripts, toloka-helper and f8-helper, are used in jest tests to finalize some crowdsourcing jobs without needing the interact of a user.
