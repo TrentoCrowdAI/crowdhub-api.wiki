@@ -22,6 +22,8 @@ Add the following custom environments variables in order to use servant-api:
   - `AWS_SECRET_KEY`: mTurk secret key
   - `AWS_REGION`: mTurk region (us-east-1)
   - `AWS_ENDPOINT`: mTurk base endpoint (https://mturk-requester-sandbox.us-east-1.amazonaws.com)
+* Google OAuth:
+  - `GOOGLE_CLIENT_ID`: Google client ID used for authenticating the user
 
 ### DB init
 Inside the `src/db` folder there is a `init.sql` file which is needed to recreate the postgres DB.
