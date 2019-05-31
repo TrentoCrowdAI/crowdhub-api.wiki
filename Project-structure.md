@@ -1,6 +1,7 @@
 Project structure:
 ```
 src
+├── authentication
 ├── blocks
 │   ├── do-publish
 │   │   └── platforms
@@ -29,6 +30,9 @@ src
 ```
 
 Above will be analyzed each folder specifying its contents.
+
+* ```src/authentication```:
+  In this folder there are the files which implement the middleware used for authenticate the users. The Google OAuth   logic is located in this folder: after registering a new user the middleware pass it to all the following routes in order to allow them to perform authorization functions.
 
 * ```src/blocks```:
 
