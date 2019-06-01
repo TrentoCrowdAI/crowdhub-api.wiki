@@ -10,4 +10,4 @@ In particular it takes the `Bearer` token from the header of the request and ret
 ## Authorization
 The authorization is managed as a delegates level, each entity delegate before doing operations on data or before returning data it checks if a logged user has access to that data and the permission on that data.
 
-A table `project_collaborations` is used to allow other users, not only the creator of a project, to view and modify a project and all its related entities. The authorization logic is based on this table and on the owner id property of projects.
+The table `project_collaborations` is used to allow other users, not only the creator of a project, to view and modify a project and all its related entities. The authorization logic is based on this table and on the owner id property of projects.
