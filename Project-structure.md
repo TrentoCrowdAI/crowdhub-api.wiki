@@ -34,6 +34,8 @@ Above will be analyzed each folder specifying its contents.
 * ```src/authentication```:
   In this folder there are the files which implement the middleware used for authenticate the users. The Google OAuth   logic is located in this folder: after registering a new user the middleware pass it to all the following routes in order to allow them to perform authorization functions.
 
+  refs: [Authentication](https://github.com/TrentoCrowdAI/servant-api/wiki/Authentication)
+
 * ```src/blocks```:
 
   This folder contains the definition of each block that could be inserted in a workflow design. The index.js file exports the list of blocks available, simply loading the index.js from each block folder.
