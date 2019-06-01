@@ -15,10 +15,14 @@ The gold items are set in the figure-eight standard, so with _GOLD at the end of
 ### project
 In this table are stored projects. A project is set of workflows and items, it allows to easily group this resources.
 
+### project_collaborations
+
 ### run
 
 
 ### template_do
+
+### user
 
 ### workers_of_workflow
 
