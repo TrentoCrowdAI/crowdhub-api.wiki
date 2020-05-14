@@ -34,7 +34,7 @@ Above will be analyzed each folder specifying its contents.
 * ```src/authentication```:
   In this folder there are the files which implement the middleware used for authenticate the users. The Google OAuth   logic is located in this folder: after registering a new user the middleware pass it to all the following routes in order to allow them to perform authorization functions.
 
-  refs: [Authentication](https://github.com/TrentoCrowdAI/servant-api/wiki/Authentication)
+  refs: [Authentication](https://github.com/TrentoCrowdAI/crowdhub-api/wiki/Authentication)
 
 * ```src/blocks```:
 
@@ -44,7 +44,7 @@ By default we have three different types of block:
   * do-wait: its role is, every tot minutes, check if a specified crowdsourcing job, previously started on a platform, has finished and collect the results. 
   * lambda: this block permits to execute custom javascript code which could elaborate the input obtained from the previous block.
 
-  refs: [How to add a new block](https://github.com/TrentoCrowdAI/servant-api/wiki/How-to-add-new-Blocks)
+  refs: [How to add a new block](https://github.com/TrentoCrowdAI/crowdhub-api/wiki/How-to-add-new-Blocks)
 
 * ```src/config```:
 
@@ -59,12 +59,12 @@ By default we have three different types of block:
 
 * ```src/dao```:
 
-  This folder contains the DAO implementation per each entity of servant. This modules interact directly with the postgres DB executing queries and retrieving the results.
-  refs: [DB entities](https://github.com/TrentoCrowdAI/servant-api/wiki/DB-entities)
+  This folder contains the DAO implementation for each entity of CrowdHub. These modules interact directly with the Postgres DB executing queries and retrieving the results.
+  refs: [DB entities](https://github.com/TrentoCrowdAI/crowdhub-api/wiki/DB-entities)
 
 * ```src/db```:
 
-  The init.sql file is useful to recreate the postgres DB of the entire project. 
+  The init.sql file is useful to recreate the Postgres DB of the entire project. 
   The index.js file contains a wrapper method used to execute queries on the db using an easy argument replacing logic and a retry logic. There is even a table which defines the available table in the DB without writing the table's name as a string.
 
 * ```src/delegates```:
@@ -73,9 +73,9 @@ By default we have three different types of block:
 
 * ```src/platform-api```:
 
-  Each folder located in this directory is a crowdsourcing platform that the project supports. Every folder has a file which implements the calls of the API for the specific platform.
-  By default there are two folders: f8 and toloka.
+  Each folder located in this directory is a crowdsourcing platform that the project supports. Every folder has a file that implements the calls of the API for the specific platform.
+  By default, there are two folders: f8 and toloka.
 
 * ```src/utils```:
 
-  This folder contains useful code shared among the entire project and not specifically related to some logic of servant. In particular two scripts, toloka-helper and f8-helper, are used in jest tests to finalize some crowdsourcing jobs without needing the interact of a user.
+  This folder contains useful code shared among the entire project and not specifically related to some logic of CrowdHub. In particular two scripts, toloka-helper and f8-helper, are used in jest tests to finalize some crowdsourcing jobs without needing the interact of a user.
