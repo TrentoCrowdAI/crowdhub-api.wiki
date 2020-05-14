@@ -55,7 +55,7 @@ By default we have three different types of block:
   In this folder there are modules used to define the endpoints of the API. Each file refers to an entity, so it defines the endpoints of that entity and it is named as name-of-the-entity.controller.js.
   Each controller file has its own .spec.js file which contains the tests related to that controller.
 
-  refs: [Servant endpoint definition (swagger file)](https://github.com/TrentoCrowdAI/servant-api/blob/develop/swagger.yaml)
+  refs: [CrowdHub endpoint definition (swagger file)](https://github.com/TrentoCrowdAI/crowdhub-api/blob/develop/swagger.yaml)
 
 * ```src/dao```:
 
